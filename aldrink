@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Personal - Aldrink Carlos Coyo Altamirano</title>
+    <style>
+        /* Estilos generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Encabezado */
+        header {
+            background: linear-gradient(135deg, #6e48aa, #9d50bb);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        .profile h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .profile p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Navegación */
+        nav {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: center;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-menu li {
+            padding: 1rem;
+        }
+        
+        .nav-menu a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-menu a:hover {
+            color: #6e48aa;
+        }
+        
+        /* Contenido principal */
+        main {
+            padding: 3rem 0;
+        }
+        
+        .blog-posts {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .post-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .post-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .post-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .post-content {
+            padding: 1.5rem;
+        }
+        
+        .post-content h2 {
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+        
+        .post-meta {
+            color: #777;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .post-excerpt {
+            margin-bottom: 1rem;
+        }
+        
+        .read-more {
+            display: inline-block;
+            color: #6e48aa;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        /* Sobre mí */
+        .about {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 3rem;
+        }
+        
+        .about h2 {
+            margin-bottom: 1rem;
+            color: #333;
+            text-align: center;
+        }
+        
+        /* Contacto */
+        .contact {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .contact h2 {
+            margin-bottom: 1rem;
+            color: #333;
+            text-align: center;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: #6e48aa;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        
+        .social-links a:hover {
+            background: #9d50bb;
+        }
+        
+        /* Pie de página */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-menu {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .profile h1 {
+                font-size: 2rem;
+            }
+            
+            .blog-posts {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="profile">
+                <img src="https://via.placeholder.com/150" alt="Aldrink Carlos Coyo Altamirano" class="profile-img">
+                <h1>Aldrink Carlos Coyo Altamirano</h1>
+                <p>Desarrollador Web & Apasionado por la Tecnología</p>
+            </div>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container nav-container">
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main class="container">
+        <section id="blog" class="blog-posts">
+            <article class="post-card">
+                <img src="https://via.placeholder.com/400x200" alt="Post 1" class="post-img">
+                <div class="post-content">
+                    <h2>Mi primer proyecto en React</h2>
+                    <div class="post-meta">Publicado el 12 de Mayo, 2023</div>
+                    <p class="post-excerpt">Cómo construí mi primera aplicación web con React y las lecciones que aprendí en el proceso...</p>
+                    <a href="#" class="read-more">Leer más</a>
+                </div>
+            </article>
+            
+            <article class="post-card">
+                <img src="https://via.placeholder.com/400x200" alt="Post 2" class="post-img">
+                <div class="post-content">
+                    <h2>Introducción a JavaScript Moderno</h2>
+                    <div class="post-meta">Publicado el 28 de Abril, 2023</div>
+                    <p class="post-excerpt">Explorando las características más importantes de ES6+ y cómo mejorar tu código JavaScript...</p>
+                    <a href="#" class="read-more">Leer más</a>
+                </div>
+            </article>
+            
+            <article class="post-card">
+                <img src="https://via.placeholder.com/400x200" alt="Post 3" class="post-img">
+                <div class="post-content">
+                    <h2>Diseño Web Responsive</h2>
+                    <div class="post-meta">Publicado el 15 de Abril, 2023</div>
+                    <p class="post-excerpt">Las mejores prácticas para crear sitios web que se vean bien en todos los dispositivos...</p>
+                    <a href="#" class="read-more">Leer más</a>
+                </div>
+            </article>
+        </section>
+        
+        <section id="sobre-mi" class="about">
+            <h2>Sobre Mí</h2>
+            <p>Hola, soy Aldrink Carlos Coyo Altamirano. Soy un apasionado desarrollador web con experiencia en HTML, CSS, JavaScript y frameworks modernos como React. Me encanta aprender nuevas tecnologías y compartir mis conocimientos a través de este blog.</p>
+            <p>Cuando no estoy programando, disfruto de la lectura, el senderismo y la fotografía. Creo firmemente en el poder de la tecnología para mejorar la vida de las personas y me esfuerzo por crear soluciones que tengan un impacto positivo.</p>
+        </section>
+        
+        <section id="contacto" class="contact">
+            <h2>Contacto</h2>
+            <p>¿Quieres ponerte en contacto conmigo? No dudes en enviarme un mensaje a través de mis redes sociales o por correo electrónico.</p>
+            <div class="social-links">
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter</a>
+                <a href="#">Email</a>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Aldrink Carlos Coyo Altamirano. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
